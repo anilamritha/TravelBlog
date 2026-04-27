@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Amritha Anil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Preloader ── -->
+  <div id="loader-wrapper">
+    <div id="loader-bg"></div>
+    <div id="loader-veil"></div>
+    <div id="loader-grain"></div>
+    <div id="loader">
+      <div id="loader-name">Amritha</div>
+      <div id="loader-rule"></div>
+      <div id="loader-caption">travel · explore · discover</div>
+    </div>
+  </div>
+
+  <!-- ── Header ── -->
+  <header class="site-header" id="siteHeader">
+    <div class="logo"><a href="index.html">amritha anil</a></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li class="active"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-content" id="pageContent">
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <img class="hero-img" src="images/hero-gateway.png" alt="New Zealand Gateway Arch">
+      <div class="hero-overlay"></div>
+      <div class="page-hero-text">
+        <h1>Get in <em>Touch</em></h1>
+        <p>Let's connect &amp; chat</p>
+      </div>
+    </section>
+
+    <!-- Contact Form + Map -->
+    <section class="contact-section">
+      <div class="contact-grid">
+
+        <!-- Left: Form -->
+        <div>
+          <h2>Send a Message</h2>
+          <div class="form-card">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com">
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+61 000 000 000">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What's on your mind?"></textarea>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </div>
+        </div>
+
+        <!-- Right: Map + Details -->
+        <div class="contact-right">
+          <h2>Find Me</h2>
+          <p class="map-heading">QUT Gardens Point</p>
+          <div class="map-card">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7079.482850355666!2d153.02446997466959!3d-27.47730831702895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b915a104c721d41%3A0xaeb9c00d1ef00171!2sQUT%20Gardens%20Point%20Campus!5e0!3m2!1sen!2sau!4v1725546970767!5m2!1sen!2sau"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="contact-details">
+            <h3>Contact Details</h3>
+            <ul>
+              <li>✉️ &nbsp;n11539151@qut.edu.au</li>
+              <li>📞 &nbsp;0406 534 267</li>
+              <li>📍 &nbsp;QUT Gardens Point, Brisbane QLD</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- References -->
+    <section class="references-section">
+      <h3>References</h3>
+      <ul>
+        <li>Icons sourced from Freepik — <a href="https://www.freepik.com" target="_blank">freepik.com</a></li>
+        <li>QUT map sourced from Google Maps — <a href="https://maps.app.goo.gl/GhsbfvUCRhNrit277" target="_blank">Google Maps</a></li>
+        <li>Colour scheme sourced from Adobe Colours — <a href="https://color.adobe.com" target="_blank">color.adobe.com</a></li>
+        <li>Background texture from Transparent Textures — <a href="https://www.transparenttextures.com" target="_blank">transparenttextures.com</a></li>
+        <li>CSS animation knowledge from W3Schools — <a href="https://www.w3schools.com/cssref/css3_pr_animation-keyframes.php" target="_blank">w3schools.com</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Fixed Social Footer -->
+  <footer class="social-footer" id="socialFooter">
+    <ul class="social-icons">
+      <li><a href="https://www.facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook"></a></li>
+      <li><a href="https://www.instagram.com/amritha.anil_/" target="_blank"><img src="images/instagram.png" alt="Instagram"></a></li>
+      <li><a href="https://www.linkedin.com/in/amritha-anil-b26556266/" target="_blank"><img src="images/linkedin.png" alt="LinkedIn"></a></li>
+      <li><a href="https://wa.me/+12345678899" target="_blank"><img src="images/whatsapp.png" alt="WhatsApp"></a></li>
+    </ul>
+  </footer>
+
+  <script>
+    const DELAY = 5600;
+    const lw  = document.getElementById('loader-wrapper');
+    const hdr = document.getElementById('siteHeader');
+    const pg  = document.getElementById('pageContent');
+    const ft  = document.getElementById('socialFooter');
+
+    setTimeout(() => {
+      lw.classList.add('loader-out');
+      setTimeout(() => lw.style.display = 'none', 800);
+      hdr.classList.add('visible');
+      pg.classList.add('visible');
+      ft.classList.add('visible');
+    }, DELAY);
+
+    window.addEventListener('scroll', () => {
+      hdr.classList.toggle('scrolled', window.scrollY > 60);
+    });
+  </script>
+</body>
+</html>

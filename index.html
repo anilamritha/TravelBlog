@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amritha Anil — Travel Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Preloader ── -->
+  <div id="loader-wrapper">
+    <div id="loader-bg"></div>
+    <div id="loader-veil"></div>
+    <div id="loader-grain"></div>
+    <div id="loader">
+      <div id="loader-name">Amritha</div>
+      <div id="loader-rule"></div>
+      <div id="loader-caption">travel · explore · discover</div>
+    </div>
+  </div>
+
+  <!-- ── Header ── -->
+  <header class="site-header" id="siteHeader">
+    <div class="logo"><a href="index.html">amritha anil</a></div>
+    <nav>
+      <ul>
+        <li class="active"><a href="index.html">Home</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-content" id="pageContent">
+
+    <!-- Video Hero -->
+    <section class="hero-video">
+      <video muted autoplay loop playsinline>
+        <source src="images/teaser.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <p class="eyebrow">Welcome to my world</p>
+        <h1>My <em>Travel</em><br>Portfolio</h1>
+        <p class="sub">Exploring the world, one frame at a time</p>
+        <a href="works.html" class="hero-cta">View My Work</a>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="arr"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section">
+      <div class="about-inner">
+        <div class="about-text">
+          <span class="tag">About me</span>
+          <h2>Hi, I'm <em>Amritha</em></h2>
+          <div class="about-divider"></div>
+          <p>I'm studying a Bachelor of Business (majoring in Marketing) and Interaction Design. Since I was young, my parents have taken me travelling across the globe — and I've never stopped.</p>
+          <p>I made this website to showcase some of the amazing places I've visited over the past few years. Each location has taught me so much and allowed me to experience different cultures and appreciate the beauty of this world.</p>
+        </div>
+        <div class="about-photo">
+          <div class="profile-ring">
+            <img src="images/Profile-Photo.jpg" alt="Amritha Anil">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Marquee Carousel -->
+    <section class="carousel-section">
+      <div class="sec-label">Photography</div>
+      <h2 class="sec-title">A Glimpse of My <em>Adventures</em></h2>
+      <div class="marquee-outer">
+        <div class="marquee-track" id="marqueeTrack">
+          <!-- Set A -->
+          <div class="m-card"><img src="images/Bali-Family.jpg"          alt="Bali Family"></div>
+          <div class="m-card"><img src="images/Sydney-Bridge.jpg"         alt="Sydney Bridge"></div>
+          <div class="m-card"><img src="images/India-Ooty.jpg"            alt="Ooty India"></div>
+          <div class="m-card"><img src="images/Melbourne-Hot-Spring.jpg"  alt="Melbourne Hot Springs"></div>
+          <div class="m-card"><img src="images/Malaysia-Pool.jpg"         alt="Malaysia Pool"></div>
+          <div class="m-card"><img src="images/New-Zealand-Gateway.jpg"   alt="New Zealand Gateway"></div>
+          <div class="m-card"><img src="images/Canberra-Balloons.jpg"     alt="Canberra Balloons"></div>
+          <div class="m-card"><img src="images/Auckland-New-Years.jpg"    alt="Auckland New Years"></div>
+          <div class="m-card"><img src="images/Melbourne-Park.jpg"        alt="Melbourne Park"></div>
+          <div class="m-card"><img src="images/New-Zealand-Park.jpg"      alt="New Zealand Park"></div>
+          <!-- Set B (duplicate for seamless loop) -->
+          <div class="m-card"><img src="images/Bali-Family.jpg"          alt="Bali Family"></div>
+          <div class="m-card"><img src="images/Sydney-Bridge.jpg"         alt="Sydney Bridge"></div>
+          <div class="m-card"><img src="images/India-Ooty.jpg"            alt="Ooty India"></div>
+          <div class="m-card"><img src="images/Melbourne-Hot-Spring.jpg"  alt="Melbourne Hot Springs"></div>
+          <div class="m-card"><img src="images/Malaysia-Pool.jpg"         alt="Malaysia Pool"></div>
+          <div class="m-card"><img src="images/New-Zealand-Gateway.jpg"   alt="New Zealand Gateway"></div>
+          <div class="m-card"><img src="images/Canberra-Balloons.jpg"     alt="Canberra Balloons"></div>
+          <div class="m-card"><img src="images/Auckland-New-Years.jpg"    alt="Auckland New Years"></div>
+          <div class="m-card"><img src="images/Melbourne-Park.jpg"        alt="Melbourne Park"></div>
+          <div class="m-card"><img src="images/New-Zealand-Park.jpg"      alt="New Zealand Park"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-strip">
+      <h2>Ready to explore my <em>adventures?</em></h2>
+      <a href="works.html" class="btn-outline">See All Works</a>
+    </section>
+
+  </main>
+
+  <!-- Fixed Social Footer -->
+  <footer class="social-footer" id="socialFooter">
+    <ul class="social-icons">
+      <li><a href="https://www.facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook"></a></li>
+      <li><a href="https://www.instagram.com/amritha.anil_/" target="_blank"><img src="images/instagram.png" alt="Instagram"></a></li>
+      <li><a href="https://www.linkedin.com/in/amritha-anil-b26556266/" target="_blank"><img src="images/linkedin.png" alt="LinkedIn"></a></li>
+      <li><a href="https://wa.me/+12345678899" target="_blank"><img src="images/whatsapp.png" alt="WhatsApp"></a></li>
+    </ul>
+  </footer>
+
+  <script>
+    const DELAY = 5600;
+    const lw  = document.getElementById('loader-wrapper');
+    const hdr = document.getElementById('siteHeader');
+    const pg  = document.getElementById('pageContent');
+    const ft  = document.getElementById('socialFooter');
+
+    setTimeout(() => {
+      lw.classList.add('loader-out');
+      setTimeout(() => lw.style.display = 'none', 800);
+      hdr.classList.add('visible');
+      pg.classList.add('visible');
+      ft.classList.add('visible');
+    }, DELAY);
+
+    window.addEventListener('scroll', () => {
+      hdr.classList.toggle('scrolled', window.scrollY > 60);
+    });
+  </script>
+</body>
+</html>
